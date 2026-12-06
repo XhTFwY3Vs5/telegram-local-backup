@@ -2,6 +2,12 @@
 
 Incremental backup for one Telegram user account. Stores chat history in SQLite and attachments on disk. Browse it offline in a read-only, Telegram-style phone frame. No bot token, hosted services, or cloud deployment.
 
+## Viewer preview
+
+Screenshot of the local viewer with fictional messages.
+
+![Telegram-style archive viewer showing a fictional group chat about a weekend hike](docs/viewer-preview.png)
+
 ## Setup (Linux, Python 3.11+)
 
 Get your Telegram API ID and hash under **API development tools** at <https://my.telegram.org/>. Enter credentials, phone number, login code, and any two-step verification password at the local prompt, not in chat.
