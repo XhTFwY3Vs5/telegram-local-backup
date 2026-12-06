@@ -1,0 +1,7 @@
+[Unit]
+Description=Back up Telegram chats to local archive
+
+[Service]
+Type=oneshot
+UMask=0077
+ExecStart=%h/git/telegram-local-backup/.venv/bin/python %h/git/telegram-local-backup/archive.py sync
