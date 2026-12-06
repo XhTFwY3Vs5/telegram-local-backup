@@ -45,3 +45,7 @@ Logs: `journalctl --user -u telegram-backup.service`. The timer runs when the us
 - For a second backup copy, stop the timer and wait for any active sync to finish. Copy `data/archive.sqlite3` and `data/media/` together to encrypted storage. Do not copy the Telegram session or `api.json` unless you explicitly need the credentials on another trusted machine. Restart the timer afterward.
 
 Run `.venv/bin/python check.py` for the local fixture check. No Telegram connection needed.
+
+## License
+
+[GNU General Public License v3.0 only](LICENSE) (`GPL-3.0-only`).
